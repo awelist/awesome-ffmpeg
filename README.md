@@ -36,6 +36,8 @@
 
 - [Avidemux](http://avidemux.sourceforge.net/) - A video editor designed for simple cutting, filtering, and encoding tasks.
 - [FFmpeg Batch AV Converter](https://www.ffmpeg-batch.com/) - A GUI for FFmpeg focused on batch processing of video files.
+- - [FFmpeg Studio](https://github.com/Alsawagh8/ffmpeg-studio) - Complete cross-platform desktop GUI for FFmpeg built with Rust and GTK4/Libadwaita, exposing FFmpeg's full encoders, filters, and CLI flags visually with live command preview, ffprobe media inspection, video thumbnails, and custom output paths.
+
 - [FrameShift](https://gaurox.dev/frameshift/) - Windows GUI for FFmpeg with Explorer integration for converting, compressing, trimming, and processing media files.
 - [HandBrake](https://handbrake.fr/) - A popular open-source video transcoder with FFmpeg as its core engine.
 - [LosslessCut](https://github.com/mifi/lossless-cut) - A simple, cross-platform tool for lossless trimming and cutting of video and audio files using FFmpeg.
