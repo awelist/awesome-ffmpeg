@@ -55,6 +55,7 @@
 - [x264 and x265](https://www.videolan.org/developers/x264.html) - High-quality open-source codecs for H.264 and H.265 video compression, often used with FFmpeg.
 - [ffWorks](https://www.ffworks.net/) - A comprehensive GUI for FFmpeg that provides an easy-to-use interface for video encoding.
 - [MKVToolNix](https://mkvtoolnix.download/) - A toolset for creating, editing, and inspecting Matroska (MKV) files using FFmpeg.
+- [halfsize](https://github.com/YKLovePython/halfsize) - Compresses a video to an exact target size and reports measured VMAF/SSIM quality for Discord, WhatsApp, WeChat, or email limits.
 
 ## Streaming and Live Broadcasting
 
