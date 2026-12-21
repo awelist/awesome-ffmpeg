@@ -35,6 +35,7 @@
 ## GUI Tools
 
 - [Avidemux](http://avidemux.sourceforge.net/) - A video editor designed for simple cutting, filtering, and encoding tasks.
+- [Cutline QC](https://github.com/liu1332833534-ship-it/cutline-qc) - Local FFmpeg-based review interface for spotting flashes, audio gaps and level changes at video edits.
 - [FFmpeg Batch AV Converter](https://www.ffmpeg-batch.com/) - A GUI for FFmpeg focused on batch processing of video files.
 - [FrameShift](https://gaurox.dev/frameshift/) - Windows GUI for FFmpeg with Explorer integration for converting, compressing, trimming, and processing media files.
 - [HandBrake](https://handbrake.fr/) - A popular open-source video transcoder with FFmpeg as its core engine.
