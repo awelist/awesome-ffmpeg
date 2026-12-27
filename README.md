@@ -70,6 +70,7 @@
 - [Hardware Acceleration](https://trac.ffmpeg.org/wiki/HWAccelIntro) - Guide to using hardware acceleration with FFmpeg (e.g., NVENC, VAAPI, and Intel Quick Sync).
 - [FFmpeg Multi-threading](https://ffmpeg.org/ffmpeg.html#Multi-threading) - Documentation on using FFmpeg’s multi-threading features for faster processing.
 - [FFmpeg with NVIDIA NVENC](https://developer.nvidia.com/ffmpeg-nvenc) - A guide to using NVIDIA’s NVENC hardware encoder with FFmpeg for faster video encoding.
+- [Browser Video Local Benchmark](https://github.com/cherryyan1987/browser-video-local-benchmark) - An open-source (MIT) benchmark suite comparing WebCodecs vs. FFmpeg.wasm for target-size compression (Discord 10MB/25MB), SRT subtitle burn-in, and 9:16 split-screen reframing, with deterministic test fixtures and Zenodo DOI dataset.
 
 ## Learning Resources
 
