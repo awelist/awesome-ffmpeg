@@ -50,6 +50,7 @@
 - [FFmpeg Encoding Tutorial](https://trac.ffmpeg.org/wiki/Encode/H.264) - A guide on encoding videos using the H.264 codec with FFmpeg.
 - [x264 and x265](https://www.videolan.org/developers/x264.html) - High-quality open-source codecs for H.264 and H.265 video compression, often used with FFmpeg.
 - [ffWorks](https://www.ffworks.net/) - A comprehensive GUI for FFmpeg that provides an easy-to-use interface for video encoding.
+- [halfsize](https://github.com/YKLovePython/halfsize) - Local FFmpeg-based video compressor that targets a specified file size using bitrate budgeting, automatic resolution selection, two-pass encoding, and SSIM/VMAF quality measurements.
 - [MKVToolNix](https://mkvtoolnix.download/) - A toolset for creating, editing, and inspecting Matroska (MKV) files using FFmpeg.
 
 ## Streaming and Live Broadcasting
