@@ -36,6 +36,7 @@
 - [HandBrake](https://handbrake.fr/) - A popular open-source video transcoder with FFmpeg as its core engine.
 - [LosslessCut](https://github.com/mifi/lossless-cut) - A simple, cross-platform tool for lossless trimming and cutting of video and audio files using FFmpeg.
 - [Shotcut](https://shotcut.org/) - A free, open-source, cross-platform video editor that uses FFmpeg for video processing.
+- [StayLocalKit Video Compressor](https://staylocalkit.com/tools/video-compressor) - Browser-based FFmpeg.wasm interface for compressing MP4, WebM, and MOV files locally to target sizes (such as 8 MB or 25 MB) without server uploads.
 
 ## Plugins and Extensions
 
