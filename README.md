@@ -37,6 +37,8 @@
 - [LosslessCut](https://github.com/mifi/lossless-cut) — A simple, cross-platform tool for lossless trimming and cutting of video and audio files using FFmpeg.
 - [Shotcut](https://shotcut.org/) — A free, open-source, cross-platform video editor that uses FFmpeg for video processing.
 
+- [SimpleAvc](https://github.com/Luciogit26/SimpleAvc) - Portable 33 KB Windows GUI converter to universal MP4 (AVC/H.264 + AAC + 2-Pass VBR target file size) powered by `ffmpeg.exe`.
+
 ## Plugins and Extensions
 
 - [FFmpeg Filters](https://ffmpeg.org/ffmpeg-filters.html) — A comprehensive list of FFmpeg’s built-in filters for audio and video processing.
